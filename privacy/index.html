@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy – AutoGest</title>
+  <title>Privacy Policy | AutoGest</title>
   <meta name="description" content="Privacy Policy of the AutoGest Android app: what the Accessibility service reads, what stays on your device and what is never collected.">
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" type="image/png" href="../icon.png">
@@ -33,7 +33,7 @@
         scheduled or set to run on a notification is running, while you record actions, or while you pick
         a point or an element or crop an image on screen. Screen content is processed on your device; only
         what you save into a script is kept, and it is never sent to us.</li>
-      <li>When you record typing, every key tap is saved — including in password fields. Anyone who has
+      <li>When you record typing, every key tap is saved, including in password fields. Anyone who has
         that script can tell what you typed, so do not share it (see section 1).</li>
       <li>Notification access (only if you use the “Wait &amp; detect notification” action or “Run on
         notification”) reads notifications from the apps you choose, only while a script with that action is
@@ -42,9 +42,9 @@
       <li>Everything you create (scripts, images, schedules, triggers, run history) is kept in the app’s
         private storage on your phone and is removed when you uninstall the app.</li>
       <li>Two things the app reads are kept on your phone so you can look back: the balance changes a
-        “Wait &amp; detect notification” step recognizes in your bank’s alerts, and — only if you turn on
-        “Screenshot when a step fails” (off by default) — the screen at the first failed step of a run.
-        Both stay on this phone only, are left out of backups and can be deleted at any time (sections 1–3).</li>
+        “Wait &amp; detect notification” step recognizes in your bank’s alerts, and (only if you turn on
+        “Screenshot when a step fails”, which is off by default) the screen at the first failed step of a run.
+        Both stay on this phone only, are left out of backups and can be deleted at any time (sections 1 to 3).</li>
       <li><strong>Only install AutoGest from Google Play.</strong> “Mod” or “cracked” copies on other
         websites are not made by us and can misuse Accessibility access to steal your data (see
         section 9).</li>
@@ -57,8 +57,8 @@
     Accessibility service. You must turn the service on yourself in the system Settings, after reading
     an in-app disclosure that explains what it does. When it is on, the app:</p>
   <ul>
-    <li><strong>Reads the content shown on screen</strong> — text, content descriptions and positions of
-      elements in the app in front of you — to find text for a “Click text” step or a “text”
+    <li><strong>Reads the content shown on screen</strong> (text, content descriptions and positions of
+      elements in the app in front of you) to find text for a “Click text” step or a “text”
       condition, and to know where the on-screen keyboard is. While you record typing, it reads the
       text field you are typing into to recognize what you typed; while a “Type characters” step
       runs, it reads that field again to check the typing came out right.</li>
@@ -71,7 +71,7 @@
       step reads the text of an element you picked (such as a product price) and keeps it in a variable;
       “Click text”, “Click node” and “Paste text” steps can also save the tapped element’s text or the
       pasted text into a variable. Variables live only in memory while the script runs, so later steps can
-      use them — for example to paste into a field or to compare — and are cleared when the script stops.
+      use them (for example to paste into a field or to compare) and are cleared when the script stops.
       Their values are never saved into the script, never written to logs and never sent anywhere. When you
       pick the element for this step, its text is only shown to you; the script stores only the element’s
       position in the layout (XPath) and view ID.</li>
@@ -87,19 +87,19 @@
       as a reduced JPEG image (at most 1280 pixels on the long side), so you can see what went wrong. It
       can show anything that was on screen at that moment, including content of other apps. It stays in
       the app’s private storage on this phone, is left out of backups and device transfers, is never
-      written to logs or sent anywhere, and is deleted together with its run — when the run drops out of
+      written to logs or sent anywhere, and is deleted together with its run, when the run drops out of
       the last 200 runs or you clear the history. Turn the option off and no new screenshots are taken.</li>
     <li><strong>Recognizes text in screenshots</strong> (text recognition, OCR, Pro; Android 11 and newer).
       “Click text (OCR)”, “Wait for text (OCR)” and “Read text (OCR)” steps, and the “Text (OCR)” condition,
       take screenshots and read the text in them, so they also work on screens that show no text to the
       Accessibility service. Recognition runs entirely on
       your device with Google ML Kit models bundled in the app; nothing is sent anywhere and the app has no
-      internet permission. The recognized text is only used during that run: to find where to tap, or —
-      for “Read text (OCR)” or “Save result to variable” — kept in a variable in memory and cleared when the
+      internet permission. The recognized text is only used during that run: to find where to tap, or,
+      for “Read text (OCR)” or “Save result to variable”, kept in a variable in memory and cleared when the
       script stops. It is never saved into the script or written to logs. The script stores only the
       rectangle of the screen area you choose to scan.</li>
-    <li><strong>Performs actions on your behalf</strong> — tap, long press, swipe, scroll, type text,
-      tap keys on the on-screen keyboard, press Back, Home, Recent apps and open the apps you picked —
+    <li><strong>Performs actions on your behalf</strong>: tap, long press, swipe, scroll, type text,
+      tap keys on the on-screen keyboard, press Back, Home, Recent apps and open the apps you picked,
       exactly as your script’s steps say.</li>
     <li><strong>Records your touches</strong> when you use the recorder, or when you record keys for a
       “Type characters” step, so they can become script steps. Nothing is added to a script until you
@@ -107,7 +107,7 @@
     <li><strong>Checks whether a new notification is an incoming call</strong>, only while a script is
       running and only if “Stop on incoming call” is on (it is on by default), so the script can stop
       and leave the phone to you. It looks only at which app posted the notification, its category
-      (for example “call”) and its layout style — never at the caller, the text or anything else in the
+      (for example “call”) and its layout style, never at the caller, the text or anything else in the
       notification. It also checks whether the phone is ringing. Nothing about calls is stored.</li>
   </ul>
 
@@ -134,7 +134,7 @@
   <ul>
     <li>the <strong>“Wait &amp; detect notification”</strong> action, which waits for a notification that
       contains the words you chose (such as “new order”) or for a balance alert from your bank, then reads
-      aloud the part you chose — for example as a payment speaker in your shop;</li>
+      aloud the part you chose, for example as a payment speaker in your shop;</li>
     <li><strong>“Run on notification”</strong>, which starts one of your scripts when a notification you
       chose arrives.</li>
   </ul>
@@ -152,18 +152,18 @@
       phone are listed so you can choose one and tap the words to look for or the amount; you can also
       type the words yourself. The script or trigger stores only the app name, the words you picked or
       typed, words to ignore, the <em>labels</em> in front of the part to read (such as “PS:”, “SD:”,
-      “ND:”) and, for SMS, the sender (such as your bank’s name) — never account numbers, amounts,
+      “ND:”) and, for SMS, the sender (such as your bank’s name). It never stores account numbers, amounts,
       balances, the names of people who sent you money or the text of the notification.</li>
-    <li><strong>Reading aloud.</strong> The part you chose — the amount (and the balance and note, if you
-      turn them on), or the title, the text or a piece you picked — is spoken by the text-to-speech engine
+    <li><strong>Reading aloud.</strong> The part you chose (the amount, plus the balance and note if you
+      turn them on, or the title, the text or a piece you picked) is spoken by the text-to-speech engine
       installed on your phone (Google, Samsung…), on the device.</li>
     <li><strong>Running a script.</strong> When a notification matches a trigger, the app starts the
       script you chose for it, at most once within the “Don’t run again for” time and only within the
       hours you set. If the script cannot start, the trigger shows when and why it was missed.</li>
     <li><strong>Saving into a variable.</strong> If you turn on “Save result to variable” for this step,
       one part of the matching notification (such as the amount, the transfer note, the title or the time)
-      is kept in a variable during that run so later steps can use it — for example to paste it into a field
-      of another app — and is cleared when the script stops. It is never saved into the script or written to
+      is kept in a variable during that run so later steps can use it (for example to paste it into a field
+      of another app) and is cleared when the script stops. It is never saved into the script or written to
       logs.</li>
     <li><strong>Keeping a log of balance changes.</strong> When a “Wait &amp; detect notification” step
       recognizes a balance alert, that change is saved on your phone under <em>Run history &gt; Balance
@@ -195,7 +195,7 @@
       <tr><td>Recorded key taps</td>
         <td>For “Type characters” steps: each key tap’s position on the keyboard and timing, the keyboard’s
           size and position, your keyboard app’s package name, and the recognized text (left empty for
-          password fields — see section 1)</td>
+          password fields; see section 1)</td>
         <td>To tap the same keys again, and to check the result</td></tr>
       <tr><td>Template images</td>
         <td>A downscaled copy of images you pick with the system photo picker, or an area you crop from
@@ -217,7 +217,7 @@
         <td>So you can see what was on screen when the step failed</td></tr>
       <tr><td>Balance changes</td>
         <td>For balance alerts recognized by a “Wait &amp; detect notification” step: time, app, money in
-          or out, amount and currency, balance and transfer note — up to 1,000 per script (see section 2).
+          or out, amount and currency, balance and transfer note, up to 1,000 per script (see section 2).
           Left out of backups</td>
         <td>So you can look back at money that came in or went out</td></tr>
       <tr><td>Schedules</td>
@@ -226,7 +226,7 @@
       <tr><td>Notification samples</td>
         <td>For the “Wait &amp; detect notification” action and “Run on notification”: the package and name
           of each app you chose, the words you picked or typed, words to ignore, the labels in front of the
-          part to read, for SMS the sender, and your reading options (no text of any notification — see
+          part to read, for SMS the sender, and your reading options (no text of any notification; see
           section 2)</td>
         <td>To recognise later notifications in the same format</td></tr>
       <tr><td>Triggers</td>
@@ -295,8 +295,8 @@
 
   <h2>6. Sharing a script</h2>
   <p>A script leaves your phone only when you choose to export or share it. The exported
-    <code>.autoscript</code> file contains the script’s steps — including recorded key taps and text you
-    typed while recording — and any template images it uses. Check a script before you share it, and
+    <code>.autoscript</code> file contains the script’s steps (including recorded key taps and text you
+    typed while recording) and any template images it uses. Check a script before you share it, and
     never share one that contains a password or other private text. You pick
     where it goes (Downloads folder, a messaging app, email…), and that destination’s own privacy
     policy applies. Importing a file someone sent you only reads that file. A “Wait &amp; detect
@@ -335,7 +335,7 @@
   <p><strong>Only install AutoGest from Google Play.</strong> We do not publish the app anywhere else.
     Copies offered on other websites as “mod”, “cracked” or “Pro unlocked” are not made by us and are
     not covered by this policy. Because such a copy asks for the same Accessibility access, a malicious
-    one can read everything on your screen — including messages, passwords and banking codes — tap and
+    one can read everything on your screen (including messages, passwords and banking codes), tap and
     type on your behalf, and send that data away. If you installed AutoGest from anywhere other than
     Google Play, turn off its Accessibility service, uninstall it and install it again from Google
     Play.</p>
